@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Vert — Paysagiste local</title>
+  <meta name="description" content="Entreprise de paysagisme : tonte, remise en état, entretien, terrasse, aménagement extérieur et devis gratuit.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a href="#" class="brand">
+    <span>AV</span>
+    <div><strong>Atelier Vert</strong><small>Paysagiste local</small></div>
+  </a>
+  <nav>
+    <a href="#avantapres">Avant / Après</a>
+    <a href="#realisations">Réalisations</a>
+    <a href="#services">Services</a>
+    <a href="#robots">Robots</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="cta" href="#contact">Devis gratuit</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="heroText">
+      <p class="tag">Entretien • Remise en état • Aménagement extérieur</p>
+      <h1>Redonnez vie à votre jardin.</h1>
+      <p>Une entreprise locale pour transformer les extérieurs négligés en espaces propres, agréables et faciles à entretenir.</p>
+      <div class="buttons">
+        <a href="#avantapres" class="btn primary">Voir l’avant / après</a>
+        <a href="#contact" class="btn secondary">Demander un devis</a>
+      </div>
+      <div class="trust">
+        <span>⭐ 4,9/5 avis clients</span>
+        <span>✅ Devis gratuit</span>
+        <span>📍 Intervention locale</span>
+        <span>🤖 Robots tondeuses</span>
+      </div>
+    </div>
+
+    <div class="heroGallery">
+      <img class="big" src="./images/apres-pelouse.png" alt="Pelouse entretenue après tonte">
+      <img class="small one" src="./images/avant-pelouse.png" alt="Pelouse haute avant intervention">
+      <img class="small two" src="./images/terrasse.png" alt="Terrasse bois aménagée avec éclairage">
+    </div>
+  </section>
+
+  <section id="avantapres" class="section dark">
+    <div class="sectionTitle center">
+      <p class="tag">Avant / Après interactif</p>
+      <h2>La transformation parle d’elle-même.</h2>
+      <p>Glissez la barre pour voir le jardin avant intervention et après la remise en état.</p>
+    </div>
+
+    <div class="compare" id="compare">
+      <img class="after" src="./images/apres-pelouse.png" alt="Après tonte et entretien">
+      <div class="beforeWrap" id="beforeWrap">
+        <img class="before" src="./images/avant-pelouse.png" alt="Avant pelouse haute">
+      </div>
+      <div class="line" id="line"><span>↔</span></div>
+      <span class="label beforeLabel">Avant</span>
+      <span class="label afterLabel">Après</span>
+      <input type="range" min="0" max="100" value="50" id="range">
+    </div>
+  </section>
+
+  <section id="realisations" class="section">
+    <div class="sectionTitle split">
+      <div>
+        <p class="tag">Réalisations</p>
+        <h2>Des prestations réalistes pour une petite entreprise.</h2>
+      </div>
+      <p>Le site montre clairement ce que l’entreprise peut vendre : tonte, remise en état, entretien et aménagement d’un coin terrasse.</p>
+    </div>
+
+    <div class="projects">
+      <article class="project large">
+        <img src="./images/apres-pelouse.png" alt="Pelouse fraîchement tondue">
+        <div><span>Entretien</span><h3>Pelouse propre et régulière</h3><p>Tonte, finitions et extérieur plus agréable au quotidien.</p></div>
+      </article>
+      <article class="project">
+        <img src="./images/avant-pelouse.png" alt="Pelouse haute avant intervention">
+        <div><span>Remise en état</span><h3>Jardin envahi</h3><p>Intervention sur herbes hautes et terrain laissé à l’abandon.</p></div>
+      </article>
+      <article class="project">
+        <img src="./images/avant-jardin.png" alt="Jardin envahi avec fleurs sauvages">
+        <div><span>Nettoyage</span><h3>Terrain à reprendre</h3><p>Débroussaillage, nettoyage et remise au propre progressive.</p></div>
+      </article>
+      <article class="project wide">
+        <img src="./images/terrasse.png" alt="Terrasse extérieure bois éclairée">
+        <div><span>Aménagement</span><h3>Coin détente extérieur</h3><p>Terrasse, mobilier, éclairage et ambiance chaleureuse.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="services" class="section services">
+    <div class="sectionTitle center">
+      <p class="tag">Services</p>
+      <h2>Une offre simple que les clients comprennent vite.</h2>
+    </div>
+
+    <div class="serviceList">
+      <div><strong>01</strong><h3>Tonte de pelouse</h3><p>Passage ponctuel ou régulier avec finitions propres.</p></div>
+      <div><strong>02</strong><h3>Débroussaillage</h3><p>Herbes hautes, jardin abandonné, remise en état.</p></div>
+      <div><strong>03</strong><h3>Entretien extérieur</h3><p>Bordures, nettoyage, évacuation possible des déchets verts.</p></div>
+      <div><strong>04</strong><h3>Petits aménagements</h3><p>Terrasse, coin détente, plantes, décoration extérieure.</p></div>
+    </div>
+  </section>
+
+  <section id="robots" class="section robot-section">
+    <div class="sectionTitle split">
+      <div>
+        <p class="tag">Robots tondeuses</p>
+        <h2>Installation et configuration de robots tondeuses.</h2>
+      </div>
+      <p>Un service moderne pour les jardins particuliers : étude du terrain, installation complète, réglages, conseils et accompagnement après la pose.</p>
+    </div>
+
+    <div class="robot-main">
+      <img src="./images/robot-etude-pro.png" alt="Paysagiste étudiant le terrain avec un robot tondeuse">
+      <div class="robot-main-text">
+        <span>Étude du terrain</span>
+        <h3>Un robot adapté à chaque jardin.</h3>
+        <p>Avant l'installation, le terrain est analysé : surface, pentes, obstacles, passages étroits, zones à éviter et emplacement idéal de la station.</p>
+        <a href="#contact" class="btn primary">Demander un devis robot</a>
+      </div>
+    </div>
+
+    <div class="robot-cards">
+      <article>
+        <img src="./images/robot-installation-pro.png" alt="Paysagistes installant un robot tondeuse">
+        <div>
+          <span>Installation complète</span>
+          <h3>Pose, réglages et mise en service</h3>
+          <p>Installation du robot, paramétrage, premiers tests et explication du fonctionnement au client.</p>
+        </div>
+      </article>
+
+      <article>
+        <img src="./images/robots-marques-pro.png" alt="Marques compatibles de robots tondeuses">
+        <div>
+          <span>Marques compatibles</span>
+          <h3>Husqvarna, Gardena, Segway, Mammotion, Worx</h3>
+          <p>Des solutions adaptées aux petits jardins comme aux grandes surfaces.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+  <section class="method">
+    <div>
+      <p class="tag">Méthode</p>
+      <h2>Un chantier simple, clair et sans mauvaise surprise.</h2>
+    </div>
+    <div class="steps">
+      <div><span>1</span><h3>Photos ou visite</h3><p>Le client envoie des photos ou demande un passage.</p></div>
+      <div><span>2</span><h3>Devis clair</h3><p>Prix, délai, prestation incluse et options.</p></div>
+      <div><span>3</span><h3>Intervention propre</h3><p>Réalisation, finitions et nettoyage après chantier.</p></div>
+    </div>
+  </section>
+
+  <section class="review">
+    <div><span>★★★★★</span><strong>4,9/5 sur Google</strong><p>Vous avez apprécié l’intervention ? Votre avis aide l’entreprise à gagner la confiance de nouveaux clients.</p></div>
+    <a href="#" class="btn secondary">Laisser un avis</a>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div>
+      <p class="tag">Contact</p>
+      <h2>Demandez un devis gratuit.</h2>
+      <p>📞 06 12 34 56 78</p>
+      <p>📍 Intervention dans un rayon de 30 km</p>
+      <p>🕒 Lun-Sam : 8h - 19h</p>
+    </div>
+    <form>
+      <input placeholder="Nom" required>
+      <input placeholder="Téléphone" required>
+      <select required>
+        <option value="">Type de besoin</option>
+        <option>Tonte de pelouse</option>
+        <option>Débroussaillage</option>
+        <option>Remise en état</option>
+        <option>Aménagement extérieur</option>
+      </select>
+      <textarea placeholder="Décrivez votre jardin ou votre projet"></textarea>
+      <button>Envoyer la demande</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <strong>Atelier Vert</strong>
+  <span>Site vitrine pour entreprise de paysagisme locale</span>
+</footer>
+
+<a href="#contact" class="sticky">Demander un devis</a>
+<script src="script.js"></script>
+</body>
+</html>

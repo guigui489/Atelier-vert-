@@ -1,0 +1,1 @@
+const range=document.getElementById('range');const beforeWrap=document.getElementById('beforeWrap');const line=document.getElementById('line');range.addEventListener('input',e=>{beforeWrap.style.width=e.target.value+'%';line.style.left=e.target.value+'%'});document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();alert('Demande envoyée !')});
